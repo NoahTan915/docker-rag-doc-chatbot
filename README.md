@@ -1,4 +1,4 @@
-# RAG Chatbot
+# RAG Chatbot 
 
 A local Retrieval-Augmented Generation (RAG) chatbot built with FastAPI, LangChain, OpenAI, FAISS, and Docker.
 
